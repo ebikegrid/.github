@@ -8,7 +8,7 @@
 
 **[ebikegrid.com](https://ebikegrid.com/)** compares e-bikes sold across Europe by **quote-verified technical specifications** (`Wh`, `kg`, `Nm`, drive system, torque vs. cadence sensor), **daily EUR shop prices**, **battery energy value (`€/Wh`)**, and a **physics-based `Wh/km` range model**.
 
-Available in 4 languages: **[English](https://ebikegrid.com/)** · **[Deutsch](https://ebikegrid.com/de/)** · **[Français](https://ebikegrid.com/fr/)** · **[Nederlands](https://ebikegrid.com/nl/)**
+Available in 6 languages: **[English](https://ebikegrid.com/)** · **[Deutsch](https://ebikegrid.com/de/)** · **[Français](https://ebikegrid.com/fr/)** · **[Nederlands](https://ebikegrid.com/nl/)** · **[Español](https://ebikegrid.com/es/)** · **[Slovenčina](https://ebikegrid.com/sk/)**
 
 ---
 
