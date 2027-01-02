@@ -14,11 +14,11 @@ Available in 4 languages: **[English](https://ebikegrid.com/)** · **[Deutsch](h
 
 ## Open Dataset (CC BY 4.0)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25733202.svg)](https://doi.org/10.5281/zenodo.25733202)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25733201.svg)](https://doi.org/10.5281/zenodo.25733201)
 
 - **GitHub Repository (auto-updated weekly):** [ebikegrid/european-ebike-dataset](https://github.com/ebikegrid/european-ebike-dataset)
 - **Canonical Dataset & Schema (`ebikes.csv`, `datapackage.json`):** [ebikegrid.com/data](https://ebikegrid.com/data/)
-- **Zenodo / CERN Permanent Archive:** [10.5281/zenodo.25733202](https://doi.org/10.5281/zenodo.25733202)
+- **Zenodo / CERN Permanent Archive:** [10.5281/zenodo.25733201](https://doi.org/10.5281/zenodo.25733201)
 - **Kaggle Mirror:** [kaggle.com/datasets/ebikegrid/european-e-bike-specs-and-eur-prices](https://www.kaggle.com/datasets/ebikegrid/european-e-bike-specs-and-eur-prices)
 - **Verification & Range Methodology:** [ebikegrid.com/methodology](https://ebikegrid.com/methodology/)
 
@@ -26,7 +26,7 @@ Available in 4 languages: **[English](https://ebikegrid.com/)** · **[Deutsch](h
 
 - **[Claimed vs. Estimated E-Bike Range](https://ebikegrid.com/reports/claimed-vs-estimated-range/)** ([DE](https://ebikegrid.com/de/studien/hersteller-reichweite-vs-schaetzung/)) — Comparing manufacturer range claims against calibrated `Wh/km` riding scenarios.
 - **[Battery Value (€/Wh) & E-Bike Prices in Europe](https://ebikegrid.com/reports/eur-per-wh-battery-value/)** ([DE](https://ebikegrid.com/de/studien/euro-pro-wh-akku-preisvergleich/)) — Energy value per euro across categories, brands, and drive systems.
-- **[How Much Does an E-Bike Really Weigh?](https://ebikegrid.com/reports/ebike-weight-study/)** ([DE](https://ebikegrid.com/de/studien/was-wiegt-ein-e-bike-wirklich/)) — Complete e-bike weights including the battery across 400+ models.
+- **[How Much Does an E-Bike Really Weigh?](https://ebikegrid.com/reports/ebike-weight-study/)** ([DE](https://ebikegrid.com/de/studien/was-wiegt-ein-e-bike-wirklich/)) — Complete e-bike weights including the battery across 1,600+ models.
 
 ## Interactive Tools & Benchmarks
 
